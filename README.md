@@ -24,3 +24,5 @@
   <img src="https://github-readme-stats.vercel.app/api?username=Gopichand-2004&show_icons=true&theme=radical&hide_border=true" alt="Gopi's GitHub stats" height="180px" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gopichand-2004&layout=compact&theme=radical&hide_border=true" alt="Top Langs" height="180px" />
 </p>
+### 📊 My LeetCode Stats
+[![Jala Gopi chand LeetCode Stats](https://leetcode-stats.vercel.app/api?username=LeetCodeGopi&theme=Dark)](https://github.com/JeremyTsaii/leetcode-stats)
